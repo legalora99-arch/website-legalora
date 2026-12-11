@@ -26,7 +26,7 @@ a{color:var(--navy)}
 .nav.open{display:flex}
 .nav a:not(.btn){padding:12px 0;text-decoration:none;color:var(--ink);font-weight:500;border-bottom:1px solid var(--grey)}
 .nav-cta{margin-top:14px}
-.hero{padding:40px 0 56px;background:linear-gradient(180deg,var(--grey),#fff 70%)}
+.hero{padding:40px 0 56px;background:linear-gradient(90deg,rgba(255,255,255,.9),rgba(255,255,255,.55)),url(gedung.jpg) center/cover no-repeat}
 .hero-in{display:grid;gap:36px}
 .tag{color:var(--mute);font-size:.95rem;margin:0}
 .tag:before{content:"";display:inline-block;width:28px;height:2px;background:var(--gold);vertical-align:middle;margin-right:10px}
